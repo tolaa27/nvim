@@ -1,0 +1,6 @@
+nvim.log
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
